@@ -4,9 +4,9 @@
     "title should not exceed 45 characters.",
     "startDate and endDate should follow ISO 8601 standard with a timezone offset."
   ],
-  "uniqueId": "2026Q2_1",
+  "uniqueId": "2026Q4",
   "title": "Help improve Flutter! Take our Q4 survey.",
   "url": "https://g.dev/flutter/survey-26q4-55c",
   "startDate": "2026-11-18T09:00:00-08:00",
-  "endDate": "2026-12-02T17:00:00-08:00"
+  "endDate": "2026-12-09T17:00:00-08:00"
 }
